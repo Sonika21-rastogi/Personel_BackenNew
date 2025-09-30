@@ -17,6 +17,10 @@ const transporter = nodemailer.createTransport({
   },
 });
 
+app.get('/',(req,res)=>{
+    res.send("hellooo");
+})
+
 app.post("/send-email", async (req, res) => {
   const { name, email, subject, message } = req.body;
 
